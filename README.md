@@ -18,11 +18,11 @@
 
 | Feature | What It Does |
 |---------|--------------|
-| 🤖 **AI Categorization** | Automatically tags expenses based on descriptions |
+| 🤖 **AI Categorization** |Automatically tags expenses based on descriptions |
 | 📊 **Real-Time Analytics** | Interactive Chart.js dashboards for instant insights |
 | 💬 **AI Chat Assistant** | Get explanations, budgeting tips & predictions |
 | 🎨 **Modern UI/UX** | Responsive design, animations, and dark/light mode |
-| 🔐 **Secure Auth** | Google, GitHub, Facebook, or Email login via Clerk |
+| 🔐 **Secure Auth** | Google, GitHub, Facebook, or Email login via Clerk |                                 
 
 ---
 
